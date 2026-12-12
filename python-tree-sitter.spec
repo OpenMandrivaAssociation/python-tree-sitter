@@ -10,7 +10,6 @@ BuildRequires:	python
 BuildRequires:	pkgconfig(python)
 BuildRequires:	python%{pyver}dist(pip)
 BuildRequires:	python%{pyver}dist(setuptools)
-BuildRequires:	clang
 
 %description
 Python bindings for Tree-sitter. Used by Aider's repo-map (grep-ast).
